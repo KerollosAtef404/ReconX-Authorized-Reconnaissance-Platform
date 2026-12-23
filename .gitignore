@@ -1,0 +1,42 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Build files
+build/
+dist/
+*.spec
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ReconX private scope configurations
+data/scopes/*.json
+
+# ReconX private scan results
+data/scans/*.json
+
+# Private root scope file
+data/scope.json
